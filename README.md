@@ -124,7 +124,7 @@ pip install pandas numpy matplotlib scikit-learn
 
 Run:
 python main.py
-
+```
 ![Elbow](screenshots/elbow.png)
 ![Clusters](screenshots/clusters.png)
 
